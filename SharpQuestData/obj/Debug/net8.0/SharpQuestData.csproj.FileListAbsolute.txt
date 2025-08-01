@@ -1,0 +1,35 @@
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestData.deps.json
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestData.runtimeconfig.json
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestData.dll
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestData.pdb
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestModel.dll
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestModel.pdb
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.csproj.AssemblyReference.cache
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.GeneratedMSBuildEditorConfig.editorconfig
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.AssemblyInfoInputs.cache
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.AssemblyInfo.cs
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.csproj.CoreCompileInputs.cache
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\SharpQue.1C2EAC79.Up2Date
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.dll
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\refint\SharpQuestData.dll
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.pdb
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.genruntimeconfig.cache
+D:\Study\Dotnet\Testing\SharpQuest Exercise\SharpQuestData\obj\Debug\net8.0\ref\SharpQuestData.dll
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestData.deps.json
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestData.runtimeconfig.json
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestData.dll
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestData.pdb
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestModel.dll
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\bin\Debug\net8.0\SharpQuestModel.pdb
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.csproj.AssemblyReference.cache
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.GeneratedMSBuildEditorConfig.editorconfig
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.AssemblyInfoInputs.cache
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.AssemblyInfo.cs
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.csproj.CoreCompileInputs.cache
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.sourcelink.json
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\SharpQue.1C2EAC79.Up2Date
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.dll
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\refint\SharpQuestData.dll
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.pdb
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\SharpQuestData.genruntimeconfig.cache
+D:\Study\Dotnet\Testing\SharpQuest-Exercise\SharpQuestData\obj\Debug\net8.0\ref\SharpQuestData.dll

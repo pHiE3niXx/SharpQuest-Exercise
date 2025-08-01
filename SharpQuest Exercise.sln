@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharpQuest", "SharpQuest\SharpQuest.csproj", "{7E537655-9409-4E85-85C1-82535D1B0C34}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharpQuestData", "SharpQuestData\SharpQuestData.csproj", "{EC1CAC13-9951-476C-8BF5-6FE49E20D83D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharpQuestModel", "SharpQuestModel\SharpQuestModel.csproj", "{1169775C-5FEF-41A4-B08B-238D124A0617}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7E537655-9409-4E85-85C1-82535D1B0C34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E537655-9409-4E85-85C1-82535D1B0C34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E537655-9409-4E85-85C1-82535D1B0C34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E537655-9409-4E85-85C1-82535D1B0C34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC1CAC13-9951-476C-8BF5-6FE49E20D83D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC1CAC13-9951-476C-8BF5-6FE49E20D83D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC1CAC13-9951-476C-8BF5-6FE49E20D83D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC1CAC13-9951-476C-8BF5-6FE49E20D83D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1169775C-5FEF-41A4-B08B-238D124A0617}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1169775C-5FEF-41A4-B08B-238D124A0617}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1169775C-5FEF-41A4-B08B-238D124A0617}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1169775C-5FEF-41A4-B08B-238D124A0617}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
